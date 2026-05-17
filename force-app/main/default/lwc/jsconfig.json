@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "experimentalDecorators": true,
+        "baseUrl": ".",
+        "ignoreDeprecations": "6.0"
+    },
+    "include": [
+        "**/*"
+    ]
+}

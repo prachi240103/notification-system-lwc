@@ -1,0 +1,29 @@
+<template>
+
+    <lightning-card title="Notification List">
+
+        <template if:true={notifications}>
+
+            <template
+                for:each={notifications}
+                for:item="item">
+
+                <div key={item.Id}>
+
+                    <p>{item.Title__c}</p>
+
+                    <lightning-button
+                        label="View"
+                        data-id={item.Id}
+                        onclick={handleView}>
+                    </lightning-button>
+
+                </div>
+
+            </template>
+
+        </template>
+
+    </lightning-card>
+
+</template>
