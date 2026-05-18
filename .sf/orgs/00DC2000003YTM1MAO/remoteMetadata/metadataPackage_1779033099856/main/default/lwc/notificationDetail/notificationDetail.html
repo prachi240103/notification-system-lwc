@@ -1,0 +1,20 @@
+<template>
+
+    <lightning-card title="Detail View">
+
+        <template if:true={notification}>
+
+            <p>{notification.Title__c}</p>
+
+            <p>{notification.Message__c}</p>
+
+            <lightning-button
+                label="Mark Read"
+                onclick={markRead}>
+            </lightning-button>
+
+        </template>
+
+    </lightning-card>
+
+</template>

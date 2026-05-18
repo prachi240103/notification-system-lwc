@@ -1,4 +1,6 @@
-.sf/
-.vscode/
-node_modules/
-coverage/
+.sfdx
+.localdevserver
+node_modules
+coverage
+.DS_Store
+.vscode

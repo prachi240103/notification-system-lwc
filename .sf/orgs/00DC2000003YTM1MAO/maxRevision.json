@@ -1,0 +1,162 @@
+{
+    "fileVersion": 0,
+    "serverMaxRevisionCounter": 67,
+    "sourceMembers": {
+        "Profile__Admin": {
+            "memberType": "Profile",
+            "serverRevisionCounter": 58,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "Layout__Notification__c-Notification Layout": {
+            "memberType": "Layout",
+            "serverRevisionCounter": 15,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "Profile__B2B Reordering Portal Buyer Profile": {
+            "memberType": "Profile",
+            "serverRevisionCounter": 59,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomObject__Notification__c": {
+            "memberType": "CustomObject",
+            "serverRevisionCounter": 4,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomField__Notification__c.Title__c": {
+            "memberType": "CustomField",
+            "serverRevisionCounter": 5,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomField__Notification__c.Message__c": {
+            "memberType": "CustomField",
+            "serverRevisionCounter": 8,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomField__Notification__c.Read__c": {
+            "memberType": "CustomField",
+            "serverRevisionCounter": 11,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomField__Notification__c.Status__c": {
+            "memberType": "CustomField",
+            "serverRevisionCounter": 14,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomTab__Notification__c": {
+            "memberType": "CustomTab",
+            "serverRevisionCounter": 17,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "ListView__Notification__c.All": {
+            "memberType": "ListView",
+            "serverRevisionCounter": 20,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "ApexClass__NotificationController": {
+            "memberType": "ApexClass",
+            "serverRevisionCounter": 22,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningMessageChannel__NotificationChannel": {
+            "memberType": "LightningMessageChannel",
+            "serverRevisionCounter": 23,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentBundle__notificationBell": {
+            "memberType": "LightningComponentBundle",
+            "serverRevisionCounter": 36,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationBell/notificationBell.js-meta.xml": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 37,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationBell/notificationBell.js": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 38,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationBell/notificationBell.html": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 39,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentBundle__notificationDetail": {
+            "memberType": "LightningComponentBundle",
+            "serverRevisionCounter": 64,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationDetail/notificationDetail.html": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 65,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationDetail/notificationDetail.js-meta.xml": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 66,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationDetail/notificationDetail.js": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 67,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentBundle__notificationList": {
+            "memberType": "LightningComponentBundle",
+            "serverRevisionCounter": 44,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationList/notificationList.html": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 45,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationList/notificationList.js-meta.xml": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 46,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "LightningComponentResource__notificationList/notificationList.js": {
+            "memberType": "LightningComponentResource",
+            "serverRevisionCounter": 47,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "FlexiPage__Notification_Collaboration_App": {
+            "memberType": "FlexiPage",
+            "serverRevisionCounter": 55,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "CustomTab__Notification_Collaboration_App": {
+            "memberType": "CustomTab",
+            "serverRevisionCounter": 57,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        }
+    }
+}
